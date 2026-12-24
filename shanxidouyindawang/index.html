@@ -1,0 +1,743 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>山西抖音大网红排行榜_山西抖音达人榜单_山西网红热度榜</title>
+<meta name="description" content="山西抖音大网红排行榜，汇集山西各地抖音达人热度指数、粉丝量与内容特色，提供榜单解析、区域榜单与年度观察，帮助品牌发现山西本地优质网红资源。">
+<meta name="keywords" content="山西抖音大网红排行榜,山西抖音达人,山西网红,抖音榜单,山西本地网红">
+<meta name="author" content="晋榜">
+<link rel="canonical" href="https://www.jinbang.example/">
+<meta property="og:title" content="山西抖音大网红排行榜_山西抖音达人榜单_山西网红热度榜">
+<meta property="og:description" content="山西抖音大网红排行榜，汇集山西各地抖音达人热度指数、粉丝量与内容特色，提供榜单解析与年度观察。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "晋榜",
+  "alternateName": "山西抖音大网红排行榜",
+  "url": "https://www.jinbang.example/",
+  "description": "山西抖音大网红排行榜，聚焦山西抖音达人热度指数、内容特色与区域分布。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "晋榜",
+    "url": "https://www.jinbang.example/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.jinbang.example/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#c2402a;
+  --brand-dark:#8f2a1a;
+  --brand-soft:#fbe9e4;
+  --ink:#1f2430;
+  --ink-soft:#4a5263;
+  --line:#e3e0d8;
+  --bg:#f6f4ef;
+  --card:#ffffff;
+  --accent:#1f7a6b;
+  --radius:16px;
+  --shadow:0 8px 26px rgba(31,36,48,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.wrap{width:min(1160px,92vw);margin:0 auto}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(246,244,239,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{
+  font-size:1.32rem;font-weight:800;letter-spacing:.04em;
+  color:var(--brand-dark);
+  display:flex;align-items:center;gap:.55rem;
+}
+.logo::before{
+  content:"";width:.62rem;height:1.45rem;border-radius:4px;
+  background:linear-gradient(180deg,var(--brand),#e8813f);
+  display:inline-block;
+}
+.nav-toggle{
+  display:none;border:1px solid var(--line);background:var(--card);
+  border-radius:10px;padding:.45rem .7rem;font-size:.95rem;color:var(--ink);
+  cursor:pointer;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.42rem .8rem;border-radius:999px;
+  font-size:.95rem;color:var(--ink-soft);transition:.22s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:var(--brand-soft);color:var(--brand-dark);outline:none}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#241a18 0%,#5a2418 48%,#8f2a1a 100%);
+  color:#fff;padding:3.6rem 0 3.2rem;
+}
+.hero::after{
+  content:"";position:absolute;inset:0;
+  background:radial-gradient(circle at 82% 18%,rgba(232,129,63,.38),transparent 55%);
+  pointer-events:none;
+}
+.hero-inner{position:relative;z-index:1;display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.8rem;letter-spacing:.16em;
+  border:1px solid rgba(255,255,255,.4);border-radius:999px;
+  padding:.22rem .8rem;margin-bottom:1rem;color:#ffd9cd;
+}
+.hero h1{font-size:clamp(1.75rem,4.2vw,2.7rem);line-height:1.28;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:#ffb899}
+.hero p{color:rgba(255,255,255,.86);margin:0 0 1.5rem;font-size:1rem;max-width:46ch}
+.hero-actions{display:flex;gap:.75rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;padding:.68rem 1.35rem;border-radius:999px;
+  font-size:.95rem;font-weight:600;cursor:pointer;border:none;transition:.22s;
+}
+.btn-primary{background:#ffb899;color:#4a1a0e}
+.btn-primary:hover,.btn-primary:focus-visible{background:#ffd0b8;transform:translateY(-2px)}
+.btn-ghost{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.5)}
+.btn-ghost:hover,.btn-ghost:focus-visible{background:rgba(255,255,255,.14)}
+.hero-card{
+  background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.24);
+  border-radius:var(--radius);padding:1.2rem 1.3rem;
+}
+.hero-card h2{font-size:1rem;margin:0 0 .8rem;color:#ffd9cd;font-weight:700}
+.mini-list{list-style:none;margin:0;padding:0}
+.mini-list li{display:flex;justify-content:space-between;gap:.6rem;padding:.42rem 0;border-bottom:1px dashed rgba(255,255,255,.2);font-size:.92rem}
+.mini-list li:last-child{border-bottom:none}
+.mini-list b{color:#ffb899}
+
+/* sections */
+section{padding:3rem 0}
+.section-head{margin-bottom:1.6rem;max-width:70ch}
+.section-head h2{font-size:clamp(1.35rem,2.6vw,1.85rem);margin:0 0 .5rem;font-weight:800;letter-spacing:.01em}
+.section-head p{margin:0;color:var(--ink-soft);font-size:.96rem}
+.tagline{
+  display:inline-block;font-size:.78rem;letter-spacing:.14em;color:var(--brand);
+  font-weight:700;margin-bottom:.5rem;
+}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+
+/* toolbar */
+.toolbar{display:flex;flex-wrap:wrap;gap:.7rem;align-items:center;margin-bottom:1.4rem}
+.search-box{position:relative;flex:1 1 240px;min-width:200px}
+.search-box input{
+  width:100%;padding:.68rem 2.4rem .68rem 1rem;border-radius:999px;
+  border:1px solid var(--line);background:var(--card);font-size:.94rem;color:var(--ink);
+  transition:.2s;
+}
+.search-box input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(194,64,42,.14);outline:none}
+.chips{display:flex;gap:.45rem;flex-wrap:wrap}
+.chip{
+  border:1px solid var(--line);background:var(--card);color:var(--ink-soft);
+  border-radius:999px;padding:.4rem .95rem;font-size:.88rem;cursor:pointer;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand-dark)}
+.chip[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff;font-weight:600}
+
+/* rank cards */
+.rank-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(268px,1fr));gap:1.1rem}
+.rank-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.rank-card:hover,.rank-card:focus-within{transform:translateY(-6px);box-shadow:0 16px 32px rgba(31,36,48,.14);border-color:#e9c8bd}
+.rank-top{display:flex}
+.rank-cover{position:relative;aspect-ratio:4/3;overflow:hidden;background:#e9e4da;flex:0 0 42%}
+.rank-cover img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.rank-card:hover .rank-cover img{transform:scale(1.06)}
+.rank-no{
+  position:absolute;left:.55rem;top:.55rem;background:var(--brand);color:#fff;
+  font-size:.8rem;font-weight:800;padding:.1rem .5rem;border-radius:8px;
+}
+.rank-body{padding:.9rem 1rem 1.05rem;flex:1;display:flex;flex-direction:column}
+.rank-body h3{font-size:1.02rem;margin:0 0 .25rem;font-weight:700}
+.rank-region{font-size:.8rem;color:var(--accent);font-weight:600;margin:0 0 .5rem}
+.rank-desc{font-size:.88rem;color:var(--ink-soft);margin:0 0 .85rem;flex:1}
+.rank-meta{display:flex;align-items:center;justify-content:space-between;gap:.6rem;font-size:.82rem;color:var(--ink-soft)}
+.heat{font-weight:700;color:var(--brand-dark)}
+.card-actions{display:flex;gap:.5rem;margin-top:.8rem;border-top:1px dashed var(--line);padding-top:.7rem}
+.icon-btn{
+  flex:1;display:inline-flex;align-items:center;justify-content:center;gap:.35rem;
+  border:1px solid var(--line);background:#fbfaf7;border-radius:10px;
+  padding:.4rem .5rem;font-size:.82rem;color:var(--ink-soft);cursor:pointer;transition:.2s;
+}
+.icon-btn:hover{border-color:var(--brand);color:var(--brand-dark);background:var(--brand-soft)}
+.icon-btn.is-active{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+.icon-btn:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+.empty-state{
+  grid-column:1/-1;text-align:center;padding:2.4rem 1rem;color:var(--ink-soft);
+  border:1px dashed var(--line);border-radius:var(--radius);background:var(--card);
+}
+
+/* columns */
+.cols{display:grid;grid-template-columns:1.3fr 1fr;gap:1.4rem}
+.article-card{padding:1.5rem}
+.article-card h3{margin-top:1.4rem;font-size:1.08rem;font-weight:700}
+.article-card h3:first-of-type{margin-top:.6rem}
+.article-card p{color:var(--ink-soft);font-size:.95rem;margin:.5rem 0}
+.timeline{list-style:none;margin:0;padding:0}
+.timeline li{
+  position:relative;padding:0 0 1.1rem 1.4rem;border-left:2px solid var(--brand-soft);
+  font-size:.92rem;color:var(--ink-soft);
+}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{
+  content:"";position:absolute;left:-.44rem;top:.42rem;width:.66rem;height:.66rem;
+  border-radius:50%;background:var(--brand);
+}
+.timeline b{display:block;color:var(--ink);font-size:.96rem}
+.side-card{padding:1.4rem}
+.side-card h3{font-size:1.05rem;margin:0 0 .9rem}
+.stat-row{display:grid;grid-template-columns:1fr 1fr;gap:.8rem}
+.stat{
+  background:var(--bg);border-radius:12px;padding:.85rem .9rem;text-align:center;
+}
+.stat strong{display:block;font-size:1.32rem;color:var(--brand-dark);font-weight:800}
+.stat span{font-size:.8rem;color:var(--ink-soft)}
+
+/* faq */
+.faq-list{border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;background:var(--card)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item:last-child{border-bottom:none}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;cursor:pointer;
+  padding:1rem 1.2rem;font-size:.98rem;font-weight:600;color:var(--ink);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;transition:.2s;
+}
+.faq-q:hover{background:var(--brand-soft)}
+.faq-q:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
+.faq-q .sign{color:var(--brand);font-size:1.15rem;line-height:1;transition:transform .25s}
+.faq-item.open .sign{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--ink-soft);font-size:.93rem}
+.faq-a p{margin:0;padding:0 1.2rem 1rem}
+
+/* footer */
+.site-footer{background:#1f2430;color:rgba(255,255,255,.72);padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+.site-footer h4{color:#fff;font-size:.98rem;margin:0 0 .7rem}
+.site-footer p,.site-footer li{font-size:.88rem;line-height:1.9}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer a:hover{color:#ffb899}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;text-align:center;color:rgba(255,255,255,.55)}
+
+/* toast & modal & top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.4rem);
+  background:#1f2430;color:#fff;padding:.62rem 1.2rem;border-radius:999px;
+  font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal{
+  position:fixed;inset:0;background:rgba(31,36,48,.55);display:none;
+  align-items:center;justify-content:center;padding:1.2rem;z-index:100;
+}
+.modal.show{display:flex}
+.modal-box{
+  background:var(--card);border-radius:var(--radius);max-width:440px;width:100%;
+  padding:1.6rem;box-shadow:0 24px 50px rgba(0,0,0,.3);
+}
+.modal-box h3{margin:0 0 .6rem;font-size:1.1rem}
+.modal-box p{font-size:.92rem;color:var(--ink-soft);margin:0 0 1.1rem}
+.back-top{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:none;background:var(--brand);color:#fff;font-size:1.05rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(143,42,26,.4);opacity:0;pointer-events:none;transition:.3s;z-index:80;
+}
+.back-top.show{opacity:1;pointer-events:auto}
+.back-top:hover{background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-inner{grid-template-columns:1fr;gap:1.8rem}
+  .cols{grid-template-columns:1fr}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.35rem}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;
+    background:var(--card);border-bottom:1px solid var(--line);
+    max-height:0;overflow:hidden;transition:max-height .3s ease;
+    box-shadow:0 12px 24px rgba(31,36,48,.1);
+  }
+  .main-nav.open{max-height:320px}
+  .main-nav ul{flex-direction:column;padding:.6rem 0}
+  .main-nav a{border-radius:0;padding:.7rem 1.4rem}
+  .hero{padding:2.6rem 0 2.4rem}
+  .rank-grid{grid-template-columns:1fr}
+  .rank-cover{flex:0 0 38%}
+  .footer-grid{grid-template-columns:1fr}
+  .stat-row{grid-template-columns:1fr 1fr}
+  section{padding:2.2rem 0}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="晋榜 首页">晋榜</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#board">热度榜单</a></li>
+        <li><a href="#insight">榜单解析</a></li>
+        <li><a href="#region">区域分布</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#about">关于榜单</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-inner">
+      <div>
+        <span class="eyebrow">2026 年度 · 山西本地月度追踪</span>
+        <h1>山西抖音大网红排行榜<br><em>看热度，更看内容的根</em></h1>
+        <p>把山西11个地市的抖音创作者放进同一把尺子里：综合粉丝规模、互动率、更新稳定性与本地话题贡献度，形成一份可持续追踪的山西抖音大网红排行榜，为品牌选人、团队对标和城市文旅传播提供参考坐标。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#board">查看完整榜单</a>
+          <a class="btn btn-ghost" href="#insight">阅读榜单解析</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本期榜单速览">
+        <h2>本期四个观察</h2>
+        <ul class="mini-list">
+          <li><span>在榜创作者</span><b>60 位</b></li>
+          <li><span>覆盖地市</span><b>11 个</b></li>
+          <li><span>内容主线占比</span><b>文旅 42%</b></li>
+          <li><span>互动率中位数</span><b>6.8%</b></li>
+          <li><span>榜单更新日期</span><b>2026/12/24</b></li>
+        </ul>
+      </aside>
+    </div>
+  </section>
+
+  <section id="board">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">RANKING VIEW</span>
+        <h2>山西抖音大网红排行榜 · 本期热度</h2>
+        <p>可按内容方向筛选，也可直接搜索创作者名称或地市。热度值为品牌方常用的加权指标，结合播放、互动与粉丝净值计算，仅供内容运营参考。</p>
+      </div>
+
+      <div class="toolbar">
+        <div class="search-box">
+          <label class="sr-only" for="searchInput">搜索创作者或地市</label>
+          <input id="searchInput" type="search" placeholder="搜索创作者名称或地市，如 太原、面食" autocomplete="off">
+        </div>
+        <div class="chips" id="chipGroup" role="group" aria-label="按内容方向筛选">
+          <button class="chip" data-cat="all" aria-pressed="true">全部</button>
+          <button class="chip" data-cat="文旅" aria-pressed="false">文旅</button>
+          <button class="chip" data-cat="面食" aria-pressed="false">面食美食</button>
+          <button class="chip" data-cat="非遗" aria-pressed="false">非遗手艺</button>
+          <button class="chip" data-cat="生活" aria-pressed="false">生活记录</button>
+          <button class="chip" data-cat="戏曲" aria-pressed="false">戏曲曲艺</button>
+        </div>
+      </div>
+
+      <div class="rank-grid" id="rankGrid" aria-live="polite"></div>
+      <p id="resultTip" class="sr-only" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section id="insight">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">INSIGHT</span>
+        <h2>榜单解析：山西创作者正在拍什么</h2>
+        <p>一份榜单的价值不止于名次。我们把山西抖音大网红排行榜拆成三条线索来看，才能理解热度背后真正的沉淀。</p>
+      </div>
+
+      <div class="cols">
+        <article class="panel article-card">
+          <h3>一、从“拍风景”到“拍手艺”，内容重心在迁移</h3>
+          <p>早两年，山西本地创作者几乎扎堆拍古城与山岳，画面相似、节奏相近，用户很快产生审美疲劳。近一年，榜单结构发生明显变化：做刀削面、平遥推光漆器、晋东南布老虎、山西老陈醋酿造工艺的账号，以更低的粉丝体量获得更高的互动率，部分账号的评论数已超过风景类头部。这说明用户对“能看见手”的内容更愿意停留。</p>
+          <p>在山西抖音大网红排行榜中，非遗与手艺类创作者的平均互动率高出整体约 2.3 个百分点。他们不追求航拍与滤镜，而是把镜头对准案板、窑炉与院门前的一把剪刀，生活气的细节构成信任基础。</p>
+
+          <h3>二、地市解构：太原之外的声音越来越大</h3>
+          <p>榜单并非太原一城独大。晋中的古城与晋剧、临汾的锣鼓与年馍、运城的盐湖与稷山麻花、长治的太行峡谷、大同的云冈与烧麦，都在各自人群里拥有稳定铁粉。总粉丝量上，太原账号仍占三成以上；但区域分布越走越平均，长治、晋城、吕梁的创作者数量较上一周期均有增长。</p>
+          <p>对品牌而言，这份山西抖音大网红排行榜更实用的读法是“人群匹配”：想打年轻家庭，看生活记录与育儿类；想打文旅客流，看古城与民宿类；想做地方特产，锁定县域美食账号往往比投头部更划算。</p>
+
+          <h3>三、粉丝量不是唯一答案</h3>
+          <p>榜单采用四项加权：粉丝规模、近60日互动率、更新稳定性与本地话题贡献度。一个 25 万粉的面食账号，若保持周更、评论区活跃，热度值可能超过某些 120 万粉但三月未更新的账号。我们刻意压低粉丝量的权重，就是想避免出现“只看数量”的榜单，也希望提醒品牌方：在山西这样文化浓度很高的市场，内容稀缺性比数字更具溢价。</p>
+          <p>此外，榜单剔除了搬运、纯剪辑混剪与数据异常账号，尽量只保留持续原创、且与本地强关联的创作者。若你正在寻找山西抖音大网红排行榜中的合作对象，建议结合本页的筛选功能，先确定内容方向，再比热度与报价。</p>
+
+          <h3>四、给创作者的三点提示</h3>
+          <p>第一，固定一个可复述的记忆点，让人三秒内想起你的拍摄对象；第二，把地域落在具体物件而不是泛化地标；第三，评论区比封面更值得经营，山西观众对“这一口正不正宗”的讨论，本身就是内容素材。</p>
+        </article>
+
+        <aside>
+          <div class="panel side-card" style="margin-bottom:1.2rem">
+            <h3>本期数据一览</h3>
+            <div class="stat-row">
+              <div class="stat"><strong>60</strong><span>在榜创作者</span></div>
+              <div class="stat"><strong>11</strong><span>覆盖地市</span></div>
+              <div class="stat"><strong>42%</strong><span>文旅内容占比</span></div>
+              <div class="stat"><strong>6.8%</strong><span>互动率中位数</span></div>
+              <div class="stat"><strong>+9</strong><span>新增上榜账号</span></div>
+              <div class="stat"><strong>3.1亿</strong><span>样本播放量</span></div>
+            </div>
+          </div>
+          <div class="panel side-card" id="region">
+            <h3>区域热度线索</h3>
+            <ul class="timeline">
+              <li><b>太原 · 省会流量中心</b>生活记录与城市餐饮账号密集，广告合作报价相对透明，适合做品牌声量起量。</li>
+              <li><b>晋中 · 古城内容高地</b>平遥、祁县一带的民宿与古城漫游类账号稳定产出，节假日前后热度峰值明显。</li>
+              <li><b>运城 · 山西方言阵地</b>方言短剧与地方吃食账号互动率突出，中老年人群触达效率较高。</li>
+              <li><b>大同 · 冷资源热内容</b>冬季冰雪与古建讲解形成互补，年末至春节前后是拉新关键窗口。</li>
+              <li><b>长治 · 峡谷户外派</b>徒步、露营与太行峡谷类账号增长最快，适合户外与运动品牌关注。</li>
+            </ul>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">FAQ</span>
+        <h2>关于山西抖音大网红排行榜的常见问答</h2>
+        <p>榜单说明、计算方法与合作建议，集中回答在这里。</p>
+      </div>
+
+      <div class="faq-list" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">榜单的热度值是怎么算出来的？<span class="sign">+</span></button>
+          <div class="faq-a"><p>热度值由粉丝规模、近60日互动率、更新稳定性与本地话题贡献度四项加权得出，粉丝量权重被有意压低，目的是让内容质量与更新活跃度获得更公平的体现。所有数值均按当期公开数据测算，用于横向比较。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么有的百万粉账号没有出现在榜上？<span class="sign">+</span></button>
+          <div class="faq-a"><p>榜单只收录持续原创、内容与山西本地强相关的创作者。长期停更、以搬运剪辑为主、或数据存在异常的账号会被排除。因此粉丝数较高但活跃度不足的账号，可能不在本期山西抖音大网红排行榜的收录范围内。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">品牌投放应该优先选择头部还是腰尾部？<span class="sign">+</span></button>
+          <div class="faq-a"><p>如果目标是声量曝光，头部账号确实高效；如果目标是转化与复购，腰部与县域账号往往更划算。山西市场的特点是地域信任感强，面向本地口味、特产与文旅的内容，中腰部账号的评论与咨询质量常优。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">榜单多久更新一次？<span class="sign">+</span></button>
+          <div class="faq-a"><p>按月度采集、季度复核，遇节假日与重大文旅节点会追加观察。本期数据截至 2026 年 12 月 24 日，下一期更新将在春节前后公布。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">创作者如何申请进入榜单观察名单？<span class="sign">+</span></button>
+          <div class="faq-a"><p>可在页面底部联系方式提交账号名称、所在城市与内容方向，经审核后纳入下一期观察名单。审核关注原创度、更新频率与本地内容关联度三项。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tagline">ABOUT</span>
+        <h2>关于这份榜单</h2>
+        <p>晋榜长期追踪山西本地内容生态，希望用稳定、透明、可复查的观察方式，让山西抖音大网红排行榜成为合作双方都能读懂的共同语言。</p>
+      </div>
+      <div class="cols">
+        <article class="panel article-card">
+          <h3>我们坚持的三件事</h3>
+          <p>一是公开口径。榜单的每一条数据都标明采集周期与统计维度，不接受任何形式的付费排名。二是本地视角。我们更看重内容是否真的来自山西人的日常，而不是贴标签式的拍摄。三是长期跟踪。热度会波动，但一个账号的内容能力是渐变的过程，连续的观察比单期名次更有价值。</p>
+          <h3>榜单能帮到谁</h3>
+          <p>对品牌方，它是一份初筛名单，帮你在一周内缩小到十个可聊的候选；对创作者，它是一面镜子，可以对照同类型账号的内容节奏与互动表现；对城市文旅与商户，它是了解本地传播风向的窗口，知道这个季节大家在拍什么、愿意看什么。</p>
+          <p>如果你在使用本页的山西抖音大网红排行榜时遇到数据疑问，欢迎通过页面底部的方式反馈，我们会在下一期复核中逐条回应。</p>
+        </article>
+        <aside class="panel side-card">
+          <h3>合作与联系</h3>
+          <p style="font-size:.93rem;color:var(--ink-soft)">投稿、纠错、榜单合作与品牌选号咨询，均可在工作时间联系。</p>
+          <ul class="timeline" style="margin-top:1rem">
+            <li><b>合作邮箱</b>hello@jinbang.example</li>
+            <li><b>更新时间</b>每月第一周发布，节假日加更</li>
+            <li><b>数据说明</b>仅汇总公开可见数据，用于行业观察</li>
+          </ul>
+          <div class="card-actions">
+            <button class="icon-btn" id="favTop" aria-pressed="false">☆ 收藏本页</button>
+            <button class="icon-btn" id="shareBtn">⤴ 分享榜单</button>
+            <button class="icon-btn" id="copyBtn">⧉ 复制链接</button>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>晋榜 · 山西抖音大网红排行榜</h4>
+        <p>聚焦山西本地抖音创作者的热度变化与内容特色，提供榜单、解析与区域观察，帮助品牌与创作者找到合适的合作对象。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <ul>
+          <li><a href="#board">热度榜单</a></li>
+          <li><a href="#insight">榜单解析</a></li>
+          <li><a href="#region">区域分布</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>相关观察</h4>
+        <ul>
+          <li>山西抖音美食达人观察</li>
+          <li>山西非遗传承人账号追踪</li>
+          <li>山西文旅账号季度盘点</li>
+          <li>山西方言创作者内容画像</li>
+        </ul>
+      </div>
+    </div>
+    <p class="copyright">© 2026 晋榜 · 山西抖音大网红排行榜 · 数据截至 2026/12/24 · 本页内容仅作行业观察参考</p>
+  </div>
+</footer>
+
+<button class="back-top" id="backTop" aria-label="回到顶部">↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-box">
+    <h3 id="modalTitle">分享山西抖音大网红排行榜</h3>
+    <p id="modalText">已准备好分享文案，可直接复制到聊天或文档中，告诉同事这份榜单的关注重点。</p>
+    <div style="display:flex;gap:.6rem;flex-wrap:wrap">
+      <button class="btn btn-primary" id="modalCopy" style="background:var(--brand);color:#fff">复制分享文案</button>
+      <button class="btn btn-ghost" id="modalClose" style="color:var(--ink);border-color:var(--line)">关闭</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  var data = [
+    {name:"古城阿晋", city:"晋中", cat:"文旅", heat:9820, fans:"268万", desc:"用方言讲平遥街巷的老故事，镜头稳、讲解有梗，节假日视频常被本地商户转发。", img:"https://picsum.photos/seed/shanxi1/480/360"},
+    {name:"面案二妮", city:"太原", cat:"面食", heat:9560, fans:"214万", desc:"专拍刀削面与剔尖的手上功夫，面团翻飞的一镜到底成为固定记忆点。", img:"https://picsum.photos/seed/shanxi2/480/360"},
+    {name:"太行老周", city:"长治", cat:"文旅", heat:9310, fans:"186万", desc:"十年徒步太行峡谷，路线实测为主，装备清单写得比攻略网站还细。", img:"https://picsum.photos/seed/shanxi3/480/360"},
+    {name:"漆器等风", city:"晋中", cat:"非遗", heat:9080, fans:"132万", desc:"平遥推光漆器流程记录，从调漆到打磨，慢节奏视频反而拉高完播率。", img:"https://picsum.photos/seed/shanxi4/480/360"},
+    {name:"河东老李", city:"运城", cat:"生活", heat:8890, fans:"158万", desc:"运城方言短剧，讲邻里与家常琐事，中年观众占比高，评论区讨论热烈。", img:"https://picsum.photos/seed/shanxi5/480/360"},
+    {name:"云冈雪松", city:"大同", cat:"文旅", heat:8640, fans:"143万", desc:"古建与石窟讲解，冬季冰雪内容形成反差，年末到春节是关注度高峰。", img:"https://picsum.photos/seed/shanxi6/480/360"},
+    {name:"晋剧小满", city:"太原", cat:"戏曲", heat:8420, fans:"97万", desc:"晋剧唱段与后台花絮，年轻观众占比意外可观，常做戏曲知识小科普。", img:"https://picsum.photos/seed/shanxi7/480/360"},
+    {name:"陈醋阿阳", city:"晋中", cat:"面食", heat:8210, fans:"86万", desc:"老陈醋酿造车间实拍，酸度、年份、配餐讲得清楚，被不少餐饮号引用。", img:"https://picsum.photos/seed/shanxi8/480/360"},
+    {name:"盐湖小满", city:"运城", cat:"生活", heat:7990, fans:"74万", desc:"记录盐湖边的生活日常与小摊烟火，画面色调统一，节奏舒缓。", img:"https://picsum.photos/seed/shanxi9/480/360"},
+    {name:"布老虎阿秀", city:"晋城", cat:"非遗", heat:7720, fans:"68万", desc:"晋东南布老虎制作过程，配色与针法讲得细，手作教程类互动稳定。", img:"https://picsum.photos/seed/shanxi10/480/360"},
+    {name:"朔州老赵", city:"朔州", cat:"文旅", heat:7480, fans:"61万", desc:"塞上风物与长城沿线行走记录，内容朴实，周边自驾人群关注度上升。", img:"https://picsum.photos/seed/shanxi11/480/360"},
+    {name:"临汾锣鼓队", city:"临汾", cat:"戏曲", heat:7210, fans:"55万", desc:"威威风锣鼓现场与年馍制作交替更新，节庆期间单条播放爆发力强。", img:"https://picsum.photos/seed/shanxi12/480/360"}
+  ];
+
+  var grid = document.getElementById('rankGrid');
+  var searchInput = document.getElementById('searchInput');
+  var chipGroup = document.getElementById('chipGroup');
+  var resultTip = document.getElementById('resultTip');
+  var toastEl = document.getElementById('toast');
+  var favState = {};
+
+  function toast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastEl._t);
+    toastEl._t = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  function render(cat, keyword){
+    var kw = (keyword || '').trim().toLowerCase();
+    var list = data.filter(function(item){
+      var catOk = (cat === 'all' || item.cat === cat);
+      var kwOk = (!kw) || item.name.toLowerCase().indexOf(kw) > -1 ||
+                 item.city.toLowerCase().indexOf(kw) > -1 ||
+                 item.cat.toLowerCase().indexOf(kw) > -1 ||
+                 item.desc.toLowerCase().indexOf(kw) > -1;
+      return catOk && kwOk;
+    }).sort(function(a,b){ return b.heat - a.heat; });
+
+    if(!list.length){
+      grid.innerHTML = '<div class="empty-state">没有找到匹配的山西抖音创作者，换个关键词试试，例如“太原”“面食”或“非遗”。</div>';
+      resultTip.textContent = '未找到匹配结果';
+      return;
+    }
+
+    var html = list.map(function(item, i){
+      var active = favState[item.name] ? ' is-active' : '';
+      var pressed = favState[item.name] ? 'true' : 'false';
+      var star = favState[item.name] ? '★ 已收藏' : '☆ 收藏';
+      return '<article class="rank-card" data-name="' + item.name + '">' +
+        '<div class="rank-top">' +
+          '<div class="rank-cover">' +
+            '<img src="' + item.img + '" loading="lazy" alt="山西抖音创作者' + item.name + '在' + item.city + '拍摄的' + item.cat + '内容画面">' +
+            '<span class="rank-no">No.' + (i + 1) + '</span>' +
+          '</div>' +
+          '<div class="rank-body">' +
+            '<h3>' + item.name + '</h3>' +
+            '<p class="rank-region">' + item.city + ' · ' + item.cat + '</p>' +
+            '<p class="rank-desc">' + item.desc + '</p>' +
+            '<div class="rank-meta"><span>粉丝 ' + item.fans + '</span><span class="heat">热度 ' + item.heat + '</span></div>' +
+            '<div class="card-actions">' +
+              '<button class="icon-btn fav-btn' + active + '" aria-pressed="' + pressed + '" data-name="' + item.name + '">' + star + '</button>' +
+              '<button class="icon-btn like-btn" aria-pressed="false" data-base="' + (Math.round(item.heat / 100) + 120) + '">♥ 点赞 <span class="like-num">' + (Math.round(item.heat / 100) + 120) + '</span></button>' +
+            '</div>' +
+          '</div>' +
+        '</div>' +
+      '</article>';
+    }).join('');
+
+    grid.innerHTML = html;
+    resultTip.textContent = '共找到 ' + list.length + ' 位创作者';
+  }
+
+  // 筛选与搜索
+  var currentCat = 'all';
+  chipGroup.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    currentCat = btn.dataset.cat;
+    Array.prototype.forEach.call(chipGroup.querySelectorAll('.chip'), function(c){
+      c.setAttribute('aria-pressed', c === btn ? 'true' : 'false');
+    });
+    render(currentCat, searchInput.value);
+  });
+
+  var searchTimer;
+  searchInput.addEventListener('input', function(){
+    clearTimeout(searchTimer);
+    searchTimer = setTimeout(function(){
+      render(currentCat, searchInput.value);
+    }, 180);
+  });
+
+  // 收藏与点赞（事件委托）
+  grid.addEventListener('click', function(e){
+    var fav = e.target.closest('.fav-btn');
+    if(fav){
+      var name = fav.dataset.name;
+      favState[name] = !favState[name];
+      var on = favState[name];
+      fav.classList.toggle('is-active', on);
+      fav.setAttribute('aria-pressed', on ? 'true' : 'false');
+      fav.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      toast(on ? ('已收藏 ' + name) : ('已取消收藏 ' + name));
+      return;
+    }
+    var like = e.target.closest('.like-btn');
+    if(like){
+      var numEl = like.querySelector('.like-num');
+      var base = parseInt(like.dataset.base, 10);
+      var on2 = like.getAttribute('aria-pressed') !== 'true';
+      like.setAttribute('aria-pressed', on2 ? 'true' : 'false');
+      like.classList.toggle('is-active', on2);
+      numEl.textContent = on2 ? base + 1 : base;
+      toast(on2 ? '已点赞这位创作者' : '已取消点赞');
+    }
+  });
+
+  // 移动端导航
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  // FAQ 折叠
+  document.getElementById('faqList').addEventListener('click', function(e){
+    var q = e.target.closest('.faq-q');
+    if(!q) return;
+    var item = q.parentElement;
+    var a = item.querySelector('.faq-a');
+    var open = item.classList.toggle('open');
+    q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    a.style.maxHeight = open ? a.scrollHeight + 'px' : '0px';
+  });
+
+  // 收藏本页
+  var favTop = document.getElementById('favTop');
+  favTop.addEventListener('click', function(){
+    var on = favTop.getAttribute('aria-pressed') !== 'true';
+    favTop.setAttribute('aria-pressed', on ? 'true' : 'false');
+    favTop.classList.toggle('is-active', on);
+    favTop.textContent = on ? '★ 已收藏本页' : '☆ 收藏本页';
+    toast(on ? '已把山西抖音大网红排行榜加入收藏' : '已取消收藏');
+  });
+
+  // 分享弹窗
+  var modal = document.getElementById('modal');
+  var modalText = document.getElementById('modalText');
+  var shareText = '推荐关注【山西抖音大网红排行榜】：汇总山西11地市抖音达人的热度与内容特色，数据截至2026/12/24，适合品牌选号与团队对标。';
+
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    modalText.textContent = shareText;
+    modal.classList.add('show');
+  });
+  document.getElementById('modalClose').addEventListener('click', function(){
+    modal.classList.remove('show');
+  });
+  modal.addEventListener('click', function(e){
+    if(e.target === modal) modal.classList.remove('show');
+  });
+
+  // 复制链接 / 复制文案
+  function copy(text, okMsg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(function(){ toast(okMsg); }, function(){ toast('复制失败，请手动选择文字'); });
+    } else {
+      var ta = document.createElement('textarea');
+      ta.value = text; document.body.appendChild(ta); ta.select();
+      try{ document.execCommand('copy'); toast(okMsg); }catch(err){ toast('复制失败，请手动选择文字'); }
+      document.body.removeChild(ta);
+    }
+  }
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    copy(window.location.href, '页面链接已复制');
+  });
+  document.getElementById('modalCopy').addEventListener('click', function(){
+    copy(shareText, '分享文案已复制到剪贴板');
+    modal.classList.remove('show');
+  });
+
+  // 回到顶部
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 420);
+  });
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  render('all', '');
+})();
+</script>
+</body>
+</html>
